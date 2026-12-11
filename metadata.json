@@ -1,0 +1,6 @@
+{
+  "name": "Smart Flirt AI",
+  "description": "Floating Android conversation assistant powered exclusively by Agnes AI and Django REST backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
